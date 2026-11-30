@@ -215,3 +215,13 @@ html[lang="ko"] .hero h1,html[lang="ja"] .hero h1,html[lang="zh-Hans"] .hero h1{
 .capture-card{margin:20px auto 0;max-width:430px;min-width:0;text-align:center}.capture-card a{display:block;color:var(--brand);text-decoration:none}.capture-card img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:12px;background:white}.capture-card figcaption,.capture-card span{display:block;font-size:14px;line-height:1.5;margin-top:8px;color:var(--brand)}.capture-card span{font-weight:700;text-decoration:underline}.recommend-capture{width:100%;max-width:20rem}.analysis-capture{max-width:440px}.report-capture{margin:0 auto;width:100%;max-width:460px}.report-card .visual{min-width:0}.hero h1{overflow-wrap:break-word}@media(max-width:620px){.capture-card{max-width:min(100%,350px)}.recommend-capture{max-width:20rem}.report-capture{max-width:100%}}
 
 #analysis .story-grid > .visual,#analysis .story-grid > .copy{min-width:0;max-width:100%}#analysis .analysis-capture{width:100%;max-width:440px}#analysis .copy{overflow-wrap:anywhere}@media(max-width:760px){#analysis .story-grid{grid-template-columns:minmax(0,1fr)}#analysis .analysis-capture{max-width:min(100%,350px)}}
+
+/* Batch comparison and current product capture */
+.hero-pro-batch{font-size:15px;line-height:1.55;font-weight:750;color:var(--brand);margin:8px 0 12px;overflow-wrap:anywhere}
+.batch-plans{margin:20px 0;max-width:100%;min-width:0;border:1px solid #e2dce8;border-radius:14px;overflow:hidden;background:white}
+.batch-plans table{width:100%;table-layout:fixed;border-collapse:collapse;font-size:14px;line-height:1.45;color:var(--ink)}
+.batch-plans caption{text-align:left;padding:14px 12px 8px;font-size:15px;font-weight:750;color:var(--brand);overflow-wrap:anywhere}
+.batch-plans .batch-number{width:76px}.batch-plans th,.batch-plans td{padding:10px 12px;border-bottom:1px solid #ebe7ee;overflow-wrap:anywhere;vertical-align:middle}
+.batch-plans thead th{font-size:12px;background:#f8f6fa;text-align:center}.batch-plans tbody th{text-align:left;font-weight:550}.batch-plans td{text-align:center;font-variant-numeric:tabular-nums;font-weight:650}.batch-plans td:last-child{color:var(--brand);font-size:18px;font-weight:800}.batch-plans tr:last-child th,.batch-plans tr:last-child td{border-bottom:0}
+#watermark .copy{min-width:0;overflow-wrap:anywhere}#watermark .batch-workflow-copy{font-size:15px;line-height:1.7;margin:13px 0}#watermark .watermark-batch-preview img{height:auto;width:100%;object-fit:contain}
+@media(max-width:620px){.batch-plans .batch-number{width:62px}.batch-plans th,.batch-plans td{padding:9px 7px}.batch-plans table{font-size:13px}.batch-plans caption{font-size:14px}.hero-pro-batch{font-size:14px}}
