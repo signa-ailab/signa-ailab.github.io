@@ -225,3 +225,15 @@ html[lang="ko"] .hero h1,html[lang="ja"] .hero h1,html[lang="zh-Hans"] .hero h1{
 .batch-plans thead th{font-size:12px;background:#f8f6fa;text-align:center}.batch-plans tbody th{text-align:left;font-weight:550}.batch-plans td{text-align:center;font-variant-numeric:tabular-nums;font-weight:650}.batch-plans td:last-child{color:var(--brand);font-size:18px;font-weight:800}.batch-plans tr:last-child th,.batch-plans tr:last-child td{border-bottom:0}
 #watermark .copy{min-width:0;overflow-wrap:anywhere}#watermark .batch-workflow-copy{font-size:15px;line-height:1.7;margin:13px 0}#watermark .watermark-batch-preview img{height:auto;width:100%;object-fit:contain}
 @media(max-width:620px){.batch-plans .batch-number{width:62px}.batch-plans th,.batch-plans td{padding:9px 7px}.batch-plans table{font-size:13px}.batch-plans caption{font-size:14px}.hero-pro-batch{font-size:14px}}
+/* Storage management: a localized, responsive product section. */
+.storage-section{padding:74px 0 82px;border-top:1px solid var(--line);background:#FAF9FB}
+.storage-grid{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);gap:54px;align-items:center}
+.storage-copy{min-width:0;overflow-wrap:anywhere}
+.storage-copy h2{font-size:clamp(28px,3vw,40px);line-height:1.22;letter-spacing:-.04em;margin:12px 0 18px;color:var(--ink)}
+.storage-copy p{font-size:16px;line-height:1.78;color:var(--muted);margin:0 0 14px}
+.storage-route{background:#fff;border:1px solid var(--line);border-radius:12px;padding:15px 18px;margin:18px 0;display:grid;gap:6px;color:var(--brand);font-size:14px;line-height:1.55}
+.storage-route span{color:var(--muted);font-size:13px}
+.storage-copy .storage-version{font-size:13px;margin-bottom:0}
+.storage-capture{margin:0 auto;width:100%;max-width:520px}
+.storage-capture img{box-shadow:0 12px 28px rgba(36,21,48,.07)}
+@media(max-width:760px){.storage-section{padding:52px 0 60px}.storage-grid{grid-template-columns:minmax(0,1fr);gap:24px}.storage-copy p{font-size:15px}.storage-capture{max-width:100%}}
