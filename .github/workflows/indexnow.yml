@@ -1,0 +1,29 @@
+name: IndexNow after Pages deployment
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      base_sha:
+        description: 'Previously published commit SHA (for retry)'
+        required: true
+        type: string
+permissions:
+  contents: read
+  actions: read
+jobs:
+  notify:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Notify changed public URLs
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BASE_SHA: ${{ github.event.before || inputs.base_sha }}
+          TARGET_SHA: ${{ github.sha }}
+        run: python3 .github/scripts/indexnow.py
