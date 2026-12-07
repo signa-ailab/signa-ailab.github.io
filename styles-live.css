@@ -237,3 +237,27 @@ html[lang="ko"] .hero h1,html[lang="ja"] .hero h1,html[lang="zh-Hans"] .hero h1{
 .storage-capture{margin:0 auto;width:100%;max-width:520px}
 .storage-capture img{box-shadow:0 12px 28px rgba(36,21,48,.07)}
 @media(max-width:760px){.storage-section{padding:52px 0 60px}.storage-grid{grid-template-columns:minmax(0,1fr);gap:24px}.storage-copy p{font-size:15px}.storage-capture{max-width:100%}}
+
+/* Photo editing overview */
+.photo-edit-section{padding:72px 0;background:#f8f5fb;color:#29232d;scroll-margin-top:90px}
+.photo-edit-section h2{font-size:clamp(25px,3.1vw,40px);line-height:1.23;margin:10px 0 26px;letter-spacing:-.025em}
+.edit-feature-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.edit-feature-card{min-width:0;background:#fff;border:1px solid #e5dcec;border-radius:18px;padding:23px;box-shadow:0 4px 16px rgba(57,29,87,.04)}
+.edit-feature-card:last-child{border-color:#c7b0e0;background:#fcfaff}
+.edit-feature-card h4{color:#563079;font-size:18px;line-height:1.4;margin:0 0 10px;overflow-wrap:anywhere}
+.edit-feature-card p,.edit-output{font-size:15px;line-height:1.75;color:#625c67;margin:0;overflow-wrap:anywhere}
+.edit-output{margin:24px 0 8px;max-width:900px}
+.edit-version{font-size:13px;line-height:1.55;color:#6c6474;margin:0}
+@media(max-width:1260px){.nav{gap:12px;font-size:12px}}
+@media(max-width:1000px){.edit-feature-grid{grid-template-columns:1fr}.photo-edit-section{padding:48px 0}.edit-feature-card{padding:20px}}
+
+/* Current home screen, captured on Android. */
+.shot-home{aspect-ratio:760/1383;background-size:contain;background-color:#f5f4f6}
+
+/* Real, localized photo editor captures. */
+.edit-showcase{display:grid;grid-template-columns:minmax(0,320px) minmax(0,1fr);gap:36px;align-items:center}
+.edit-screen{margin:0;min-width:0;text-align:center}
+.edit-screen img{display:block;width:100%;height:auto;border:1px solid #ded6e5;border-radius:22px;box-shadow:0 12px 30px rgba(53,29,77,.10);background:#f5f4f6}
+.edit-screen figcaption{font-size:13px;color:#6c6474;margin:10px 0 0;line-height:1.55}
+.edit-showcase .edit-feature-grid{grid-template-columns:1fr}
+@media(max-width:700px){.edit-showcase{grid-template-columns:1fr;gap:22px}.edit-screen{max-width:285px;margin:0 auto;width:100%}.edit-feature-card{padding:19px}.photo-edit-section h2{margin-bottom:22px}}
