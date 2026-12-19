@@ -252,7 +252,7 @@ html[lang="ko"] .hero h1,html[lang="ja"] .hero h1,html[lang="zh-Hans"] .hero h1{
 @media(max-width:1000px){.edit-feature-grid{grid-template-columns:1fr}.photo-edit-section{padding:48px 0}.edit-feature-card{padding:20px}}
 
 /* Current home screen, captured on Android. */
-.shot-home{aspect-ratio:760/1383;background-size:contain;background-color:#f5f4f6}
+.shot-home{aspect-ratio:760/1473;background-size:contain;background-color:#f5f4f6}
 
 /* Real, localized photo editor captures. */
 .edit-showcase{display:grid;grid-template-columns:minmax(0,320px) minmax(0,1fr);gap:36px;align-items:center}
@@ -286,3 +286,6 @@ html[lang="ko"] .hero h1,html[lang="ja"] .hero h1,html[lang="zh-Hans"] .hero h1{
 .handwriting-gallery img{height:auto;max-height:none;object-fit:contain;background:transparent}
 @media(min-width:1001px){.hero-grid{grid-template-columns:minmax(0,.98fr) minmax(0,1.02fr);gap:48px}}
 @media(max-width:560px){.handwriting-gallery{grid-template-columns:1fr}.handwriting-gallery figure:last-child{max-width:340px;justify-self:center;width:100%}.edit-result-example{margin:0 0 28px}}
+
+/* Keep localized product copy within its responsive layout. */
+main :is(h1,h2,h3,h4,p,.detail,.free-access-note){overflow-wrap:anywhere}
