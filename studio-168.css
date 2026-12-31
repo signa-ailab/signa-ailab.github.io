@@ -104,3 +104,33 @@ ul.trustline li:before{content:"✓";color:var(--brand);font-weight:800}
 .booth-detail .frame-detail{border-top:0;margin:0;padding:14px 12px 4px}.booth-detail .caption{padding:0 12px 12px}.booth-caption{margin-bottom:7px}
 
 @media(max-width:350px){.nav-wrap{padding-inline:6px;gap:4px}.brand img{width:100px}.nav-right{gap:2px}.nav-right .btn{max-width:108px}.nav-right .lang summary,.mobile-menu summary{padding-inline:3px}}
+
+/* Studio 170: actual auto-adjust results and multi-photo tools. */
+.auto-proof .auto-intro{margin:0 0 20px;color:var(--muted);line-height:1.65}
+.auto-demo-grid{display:grid;grid-template-columns:minmax(0,1.8fr) minmax(0,1fr);gap:22px;align-items:start}
+.auto-demo{min-width:0}
+.auto-demo h4{font-size:1rem;margin:0 0 10px;line-height:1.4;color:var(--ink)}
+.auto-demo-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.auto-demo-pair figure{min-width:0;margin:0}
+.auto-demo-pair img{display:block;width:100%;height:auto;border-radius:9px;background:#f0edf2}
+.auto-demo-pair figcaption{margin-top:7px;font-size:.84rem;font-weight:650;color:var(--ink)}
+.auto-demo>p{font-size:.89rem;line-height:1.55;margin-top:8px;color:var(--muted)}
+.auto-proof>.caption{margin-top:15px}
+.studio170-tools{margin:0 0 26px}
+.studio170-tools>h3{margin:0 0 13px;font-size:1.18rem;line-height:1.4}
+.studio170-tools-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.studio170-tool{min-width:0;border:1px solid var(--line);border-radius:14px;background:#fff;padding:18px}
+.studio170-tool h4{font-size:1rem;color:var(--purple);line-height:1.4;margin:0 0 8px}
+.studio170-tool p{font-size:.88rem;line-height:1.65;overflow-wrap:anywhere}
+@media(max-width:720px){
+ .auto-proof .auto-intro{margin-bottom:14px;font-size:.9rem}
+ .auto-demo-grid{grid-template-columns:1fr;gap:20px}
+ .auto-demo-pair{gap:7px}
+ .auto-demo-pair img{border-radius:6px}
+ .auto-demo-pair figcaption{font-size:.78rem}
+ .auto-demo>p{font-size:.83rem}
+ .studio170-tools{margin-bottom:20px}
+ .studio170-tools-grid{grid-template-columns:1fr;gap:9px}
+ .studio170-tool{padding:14px;border-radius:11px}
+ .studio170-tools>h3{font-size:1.08rem}
+}
