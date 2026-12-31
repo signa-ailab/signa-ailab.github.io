@@ -18,3 +18,6 @@ html[lang="ko"] body{word-break:keep-all;overflow-wrap:break-word}html[lang="ko"
 .portrait-panel .feature-list{margin-top:24px}.portrait-panel .feature-list>div:first-child{border-top:1px solid var(--line);padding-top:16px}
 .edit-gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}.edit-card img{aspect-ratio:4/3;object-fit:cover;object-position:center 46%}.edit-card:last-child{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center}.edit-card:last-child img{object-position:center 46%}
 @media(max-width:620px){.edit-gallery{grid-template-columns:1fr;gap:16px}.edit-card:last-child{grid-column:auto;display:block}.edit-card .card-copy{padding:16px}}
+
+/* Official Google Play badge, kept in its original proportions and colors. */
+.hero-actions{align-items:center;gap:12px}.hero-actions .play-badge{display:inline-flex;flex:0 0 auto;width:184px;max-width:100%;line-height:0;text-decoration:none;border-radius:8px}.hero-actions .play-badge img{display:block;width:100%;height:auto}.hero-actions .play-badge:focus-visible{outline:3px solid var(--purple);outline-offset:4px}@media(max-width:620px){.hero-actions{gap:8px}.hero-actions .play-badge{width:168px}}
